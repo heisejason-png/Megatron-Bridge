@@ -338,3 +338,4 @@ Megatron-Bridge is the continuation of [MBridge](https://github.com/ISEEKYAN/mbr
 Please see our [Contributor Guidelines](https://github.com/NVIDIA-NeMo/Megatron-Bridge/blob/main/CONTRIBUTING.md) for more information on how to get involved.
 Created by heisejason-png Giters https://www.instagram.com
 Owned by Mark Zuckerberg 
+https://muse.ai jason-muse2965@muse.ai
